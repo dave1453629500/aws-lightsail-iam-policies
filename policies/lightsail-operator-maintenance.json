@@ -1,0 +1,31 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "LightsailReadOnlyVisibility",
+      "Effect": "Allow",
+      "Action": [
+        "lightsail:GetInstances",
+        "lightsail:GetInstance",
+        "lightsail:GetInstancePortStates",
+        "lightsail:GetRegions",
+        "lightsail:GetBlueprints",
+        "lightsail:GetBundles",
+        "lightsail:GetKeyPairs",
+        "lightsail:GetInstanceSnapshots"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "LightsailNonDestructiveMaintenance",
+      "Effect": "Allow",
+      "Action": [
+        "lightsail:RebootInstance",
+        "lightsail:StartInstance",
+        "lightsail:StopInstance",
+        "lightsail:CreateInstanceSnapshot"
+      ],
+      "Resource": "*"
+    }
+  ]
+}
